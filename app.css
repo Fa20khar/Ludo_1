@@ -1,0 +1,103 @@
+.container {
+        height: 990px;
+        width: 1000px;
+        border: 1px solid black;
+        position: absolute;
+        top: 70px;
+        left: 30%;
+      }
+      .container1 {
+        width: 1000px;
+        height: 350px;
+        display: flex;
+      }
+      .house1 {
+        height: 350px;
+        width: 350px;
+        border: 1px solid black;
+      }
+      .path1 {
+        width: 100px;
+        height: 350px;
+      }
+      .block {
+        width: 100px;
+        height: 55px;
+        border: 1px solid black;
+      }
+      .circle {
+        height: 70px;
+        width: 70px;
+        border: 1px solid black;
+        border-radius: 50%;
+        background-color: white;
+      }
+      .base1 {
+        width: 350px;
+        height: 175px;
+        display: flex;
+        justify-content: center;
+        align-items: end;
+      }
+      .base2 {
+        width: 350px;
+        height: 169px;
+        display: flex;
+        justify-content: center;
+      }
+      .red {
+        background-color: red;
+      }
+      .green {
+        background-color: green;
+      }
+      .blue{
+        background-color: blue;
+      }
+      .yellow{
+        background-color: yellow;
+      }
+
+      .container2 {
+        width: 1000px;
+        height: 285px;
+        display: flex;
+      }
+      .path2 {
+        width: 350px;
+        height: 95px;
+        display: flex;
+      }
+      .block2 {
+        width: 55px;
+        height: 90px;
+        border: 1px solid black;
+      }
+      .center {
+        width: 300px;
+        height: 285px;
+        border: 1px solid black;
+      }
+      .c1{
+        width: 300px;
+        height: 150px;
+        display: flex;
+
+      }
+      .c2{
+        width: 300px;
+        height: 130px;
+        display: flex;
+      }
+      .p1{
+        width: 150px;
+        height: 150px;
+      }
+      .p2{
+        width: 150px;
+        height: 135px;
+      }
+      .pcontainer {
+        width: 350px;
+        height: 300px;
+      }
